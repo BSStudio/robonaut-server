@@ -22,7 +22,7 @@ services:
       retries: 5
       start_period: 40s
   mongo:
-    image: "mongo:9.0.9@sha256:0a914fea59146911ea5109112e93a7a2013d8f5c606aae12d86ad3c17b9df4ff"
+    image: "mongo:9.0.9@sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5"
     environment:
       # Workaround for https://jira.mongodb.org/browse/SERVER-121912
       # mongod refuses to start on Linux kernels 6.19 - 7.0.13 (e.g. the ubuntu-26.04
