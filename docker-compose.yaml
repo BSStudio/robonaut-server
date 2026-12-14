@@ -11,7 +11,7 @@ services:
     - "127.0.0.1:8080:8080"
     # healthcheck: defined by the image's HEALTHCHECK (the distroless image has no wget)
   rabbitmq:
-    image: "rabbitmq:4.4.1-management-alpine@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a"
+    image: "rabbitmq:4.4.1-management-alpine@sha256:b5a3e82ef53a56a0dc58584ccc9dac4bcf475078475fe023c13ed8abe26a7aae"
     ports:
     - "127.0.0.1:5672:5672"
     - "127.0.0.1:15672:15672"
