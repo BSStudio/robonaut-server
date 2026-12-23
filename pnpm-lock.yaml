@@ -219,8 +219,8 @@ importers:
         specifier: 7.10.1
         version: 7.10.1
       rimraf:
-        specifier: 6.1.5
-        version: 6.1.5
+        specifier: 6.1.6
+        version: 6.1.6
       supertest:
         specifier: 7.3.2
         version: 7.3.2(supports-color@7.2.0)
@@ -2039,8 +2039,8 @@ packages:
     resolution: {integrity: sha512-9LkiTwjUh6rT555DtE9rTX+BKByPfrMzEAtnlEtdEwr3Nkffwiihqe2bWADg+OQRjt9gl6ICdmB/ZFDCGAtSow==}
     engines: {node: '>= 4'}
 
-  rimraf@6.1.5:
-    resolution: {integrity: sha512-gcNfGUwu0LdM82sEP6J43BqBEtmPXbUEFRqLx44N5QuWI/juZWh78V6op/0LAO0oEZF11+4niWgJqpzKdmpQVw==}
+  rimraf@6.1.6:
+    resolution: {integrity: sha512-pM3zwgzD1R0teSBwc/fPtyCmfdrU/xz6eS/3zK0obbTmDV1Pg50ep2qnSiXO4On71AMBgsSSrnET5U12OtYdlw==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -4111,7 +4111,7 @@ snapshots:
 
   retry@0.12.0: {}
 
-  rimraf@6.1.5:
+  rimraf@6.1.6:
     dependencies:
       glob: 15.0.9
       package-json-from-dist: 1.0.1
