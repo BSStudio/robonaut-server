@@ -11,7 +11,7 @@
     "@types/node": "26.6.12",
     "@types/supertest": "7.2.1",
     "amqplib": "2.4.1",
-    "mongodb": "7.10.1",
+    "mongodb": "8.0.0",
     "rimraf": "6.1.6",
     "supertest": "7.3.2",
     "testcontainers": "12.2.3",
